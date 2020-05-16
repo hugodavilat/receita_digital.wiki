@@ -14,7 +14,7 @@ O Produto não faz…
 
 **Personas**
 1. Médico 	
-- Realiza atendimentos tanto na rede particular quanto a rede pública de saúde;
+- Realiza atendimentos tanto na rede particular quanto a rede pública de saúde; ??
 - Deve fazer um cadastro no app (Nome; CRM; endereço; telefone; e-mail;)
 - Deve cadastrar hospitais em que atende??
 - Deve adicionar uma receita pro paciente;
@@ -26,7 +26,7 @@ O Produto não faz…
 - Pode visualizar a bula do medicamento?
 - Pode visualizar seu histórico e status de receitas
 - Pode retirar o medicamento na farmácia ou nas redes públicas (regionais de saúde);
-- Pode solicitar à farmácia que acesse a receita e faça a entrega do medicamento em sua casa.
+- Pode solicitar à farmácia que acesse a receita e faça a entrega do medicamento em sua casa. ??
 
 3. Farmacêutico
 - Efetua seu cadastro app
@@ -35,7 +35,7 @@ O Produto não faz…
 - Deve validar/ queimar uma receita para o paciente ;
 - Deve invalidar/ cancelar uma receita para o paciente;	
 
-4. Farmácia
+4. Farmácia ???
 - Pública
 - Particular
 
