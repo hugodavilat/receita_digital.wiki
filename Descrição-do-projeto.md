@@ -14,30 +14,30 @@ O Produto não faz…
 
 **Personas**
 1. Médico 	
-a. Realiza atendimentos tanto na rede particular quanto a rede pública de saúde; ??
-b. Deve fazer um cadastro no app (Nome; CRM; endereço; telefone; e-mail;)
-c. Deve cadastrar hospitais em que atende??
-d. Deve adicionar uma receita para determinado paciente;
-e. Pode visualizar o histórico de receitas daquele paciente; (ultimas? de outros médicos?)
-f. Deve assinar a receita digitalmente
-g. Pode ter acesso aos nomes de medicamentos facilmente.
+ a. Realiza atendimentos tanto na rede particular quanto a rede pública de saúde; ??
+ b. Deve fazer um cadastro no app (Nome; CRM; endereço; telefone; e-mail;)
+ c. Deve cadastrar hospitais em que atende??
+ d. Deve adicionar uma receita para determinado paciente;
+ e. Pode visualizar o histórico de receitas daquele paciente; (ultimas? de outros médicos?)
+ f. Deve assinar a receita digitalmente
+ g. Pode ter acesso aos nomes de medicamentos facilmente.
 
 2. Paciente
-a. Efetua o seu cadastro no app (Nome; CPF; endereço; telefone; e-mail.)
-b. Deve visualizar sua receita (código)
-c. Pode visualizar a bula do medicamento?
-d. Pode visualizar seu histórico e status de receitas
-e. Pode retirar o medicamento na farmácia ou nas redes públicas (regionais de saúde)?;
-f. Pode solicitar à farmácia que acesse a receita e faça a entrega do medicamento em sua casa. ??
+ a. Efetua o seu cadastro no app (Nome; CPF; endereço; telefone; e-mail.)
+ b. Deve visualizar sua receita (código)
+ c. Pode visualizar a bula do medicamento?
+ d. Pode visualizar seu histórico e status de receitas
+ e. Pode retirar o medicamento na farmácia ou nas redes públicas (regionais de saúde)?;
+ f. Pode solicitar à farmácia que acesse a receita e faça a entrega do medicamento em sua casa. ?? 
 
 3. Farmacêutico
-a. Efetua seu cadastro app (Nome; endereço; CRF; Telefone; e-mail; (local onde trabalha?));
-b. Deve visualizar a receita de um paciente;
-c. Deve validar/ queimar uma receita para o paciente ;
-d. Deve invalidar/ cancelar uma receita para o paciente;	
-e. Deve assinar a receita digitalmente;
+ a. Efetua seu cadastro app (Nome; endereço; CRF; Telefone; e-mail; (local onde trabalha?));
+ b. Deve visualizar a receita de um paciente;
+ c. Deve validar/ queimar uma receita para o paciente ;
+ d. Deve invalidar/ cancelar uma receita para o paciente;	
+ e. Deve assinar a receita digitalmente; 
 
 4. Farmácia ???
-a. Pública
-b. Particular
+ a. Pública
+ b. Particular
 
